@@ -6,6 +6,7 @@
 | ------- |
 | [0058-length-of-last-word](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0058-length-of-last-word) |
 | [1078-remove-outermost-parentheses](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1078-remove-outermost-parentheses) |
+| [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2039-sum-game](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2039-sum-game) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0001-two-sum) |
+| [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2212-removing-minimum-and-maximum-from-array) |
@@ -69,6 +71,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0001-two-sum) |
+| [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
@@ -98,6 +101,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
@@ -111,6 +115,7 @@
 ## Sorting
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4078-maximum-alternating-sum-of-squares) |
@@ -136,4 +141,12 @@
 |  |
 | ------- |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
