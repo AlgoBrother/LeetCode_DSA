@@ -102,6 +102,7 @@
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
@@ -145,8 +146,21 @@
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
+## Graph Theory
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
