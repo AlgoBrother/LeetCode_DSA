@@ -37,6 +37,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0001-two-sum) |
+| [0046-permutations](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0046-permutations) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
@@ -165,4 +166,8 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
