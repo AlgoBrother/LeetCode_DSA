@@ -9,6 +9,7 @@
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2039-sum-game](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2039-sum-game) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4220-minimum-operations-to-sort-a-string) |
@@ -132,6 +133,7 @@
 | ------- |
 | [1078-remove-outermost-parentheses](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -170,4 +172,8 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0046-permutations) |
+## Simulation
+|  |
+| ------- |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
