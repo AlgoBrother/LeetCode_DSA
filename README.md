@@ -42,6 +42,7 @@
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
+| [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
@@ -152,6 +153,7 @@
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
 ## Union-Find
 |  |
 | ------- |
@@ -160,6 +162,7 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -176,4 +179,16 @@
 |  |
 | ------- |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
