@@ -9,6 +9,7 @@
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2039-sum-game](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2039-sum-game) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [2039-sum-game](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2039-sum-game) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4078-maximum-alternating-sum-of-squares) |
@@ -57,6 +59,7 @@
 | ------- |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 ## Minimax
 |  |
