@@ -46,6 +46,7 @@
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2212-removing-minimum-and-maximum-from-array) |
+| [2342-minimum-average-difference](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2342-minimum-average-difference) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
+| [2342-minimum-average-difference](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2342-minimum-average-difference) |
 | [4284-smallest-stable-index-i](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4284-smallest-stable-index-i) |
 ## Zero-Sum Game
 |  |
