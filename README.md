@@ -48,6 +48,7 @@
 | [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2342-minimum-average-difference](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2342-minimum-average-difference) |
+| [2388-replace-elements-in-an-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2393-match-substring-after-replacement) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
@@ -84,6 +85,7 @@
 | [0001-two-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0001-two-sum) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2388-replace-elements-in-an-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2393-match-substring-after-replacement) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
@@ -186,6 +188,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2388-replace-elements-in-an-array](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2388-replace-elements-in-an-array) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
