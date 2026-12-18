@@ -52,6 +52,7 @@
 | [2393-match-substring-after-replacement](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2393-match-substring-after-replacement) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4078-maximum-alternating-sum-of-squares) |
@@ -65,6 +66,7 @@
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 ## Minimax
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 | ------- |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2342-minimum-average-difference](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2342-minimum-average-difference) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [4284-smallest-stable-index-i](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4284-smallest-stable-index-i) |
 ## Zero-Sum Game
 |  |
@@ -206,4 +209,8 @@
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2393-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
