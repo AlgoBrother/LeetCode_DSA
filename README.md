@@ -42,6 +42,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0001-two-sum) |
 | [0046-permutations](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0046-permutations) |
+| [0198-house-robber](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0198-house-robber) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
@@ -62,6 +63,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0198-house-robber) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
