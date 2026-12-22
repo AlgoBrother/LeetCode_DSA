@@ -46,6 +46,7 @@
 | [0001-two-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0001-two-sum) |
 | [0046-permutations](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0046-permutations) |
 | [0198-house-robber](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
@@ -68,6 +69,7 @@
 | ------- |
 | [0198-house-robber](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
+| [0300-longest-increasing-subsequence](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -138,6 +140,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 ## Sorting
@@ -231,4 +234,8 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
