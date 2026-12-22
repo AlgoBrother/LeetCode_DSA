@@ -19,6 +19,7 @@
 ## Math
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2039-sum-game](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2039-sum-game) |
 | [4248-count-commas-in-range-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4248-count-commas-in-range-ii) |
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0198-house-robber) |
+| [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -121,6 +123,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -215,4 +218,12 @@
 |  |
 | ------- |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
