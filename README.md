@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
+| [0672-bulb-switcher-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
 | [2039-sum-game](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2039-sum-game) |
 | [4248-count-commas-in-range-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/4248-count-commas-in-range-ii) |
@@ -125,11 +126,13 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
+| [0672-bulb-switcher-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -177,6 +180,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [2201-valid-arrangement-of-pairs](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2201-valid-arrangement-of-pairs) |
