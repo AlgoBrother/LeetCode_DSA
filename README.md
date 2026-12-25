@@ -49,6 +49,7 @@
 | [0198-house-robber](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0200-number-of-islands) |
 | [0300-longest-increasing-subsequence](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
+| [1036-rotting-oranges](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1036-rotting-oranges) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2002-stone-game-viii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/2002-stone-game-viii) |
@@ -135,6 +136,7 @@
 | [0200-number-of-islands](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0279-perfect-squares) |
 | [0672-bulb-switcher-ii](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
+| [1036-rotting-oranges](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1036-rotting-oranges) |
 | [1308-smallest-string-with-swaps](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -142,6 +144,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/0200-number-of-islands) |
+| [1036-rotting-oranges](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/1036-rotting-oranges) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/AlgoBrother/LeetCode_DSA/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Binary Search
 |  |
